@@ -9,4 +9,5 @@ interface DataviewJSOptions {
 }
 declare const DataviewJS: QuartzTransformerPlugin<DataviewJSOptions>;
 
-export { DataviewJS, type DataviewJSOptions };
+export { DataviewJS };
+export type { DataviewJSOptions };

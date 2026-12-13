@@ -57,27 +57,27 @@
   },
   "dependencies": {
     "@quartz-community/types": "*",
-    "linkedom": "^0.18.5",
-    "unist-util-visit": "^5.0.0"
+    "linkedom": "^0.18.15",
+    "unist-util-visit": "^5.2.0"
   },
   "devDependencies": {
-    "@changesets/cli": "^2.29.0",
+    "@changesets/cli": "^3.2.0",
     "@types/mdast": "^4.0.4",
-    "@types/node": "^24.10.0",
-    "@typescript-eslint/eslint-plugin": "^7.18.0",
-    "@typescript-eslint/parser": "^7.18.0",
-    "eslint": "^8.57.0",
-    "eslint-config-prettier": "^9.1.0",
-    "prettier": "^3.6.2",
+    "@types/node": "^26.6.12",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "prettier": "^3.10.2",
     "rehype-stringify": "^10.0.1",
     "remark-gfm": "^4.0.1",
     "remark-parse": "^11.0.0",
     "remark-rehype": "^11.1.2",
-    "tsup": "^8.5.0",
-    "typescript": "^5.9.3",
+    "tsup": "^9.0.0",
+    "typescript": "^6.0.3",
     "unified": "^11.0.5",
     "vfile": "^6.0.3",
-    "vitest": "^2.1.9"
+    "vitest": "^5.1.2"
   },
   "quartz": {
     "name": "DataviewJS",
@@ -103,5 +103,43 @@
   },
   "publishConfig": {
     "access": "public"
+  },
+  "allowScripts": {
+    "esbuild@0": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      [
+        null,
+        null,
+        true
+      ]
+    ],
+    "esbuild@0.28.2": true
   }
 }
